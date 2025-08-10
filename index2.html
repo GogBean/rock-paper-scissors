@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-200 flex justify-center items-center min-h-screen">
+
+  <div class="bg-white p-6 rounded-xl shadow-xl text-center w-full max-w-md">
+    <h1 class="text-3xl font-bold text-purple-700 mb-4">Rock Paper Scissors</h1>
+
+    <!-- Score Section -->
+    <div class="flex justify-around text-xl font-semibold text-gray-700 mb-6">
+      <div>
+        <p>You</p>
+        <p id="player-score">0</p>
+      </div>
+      <div>
+        <p>Computer</p>
+        <p id="computer-score">0</p>
+      </div>
+    </div>
+
+    <!-- Choice Display -->
+    <div class="flex justify-around items-center mb-6">
+      <div>
+        <p class="font-medium text-gray-500">Your Choice</p>
+        <p id="player-choice" class="text-xl mt-2">-</p>
+      </div>
+      <p class="text-xl font-bold">VS</p>
+      <div>
+        <p class="font-medium text-gray-500">Computer's Choice</p>
+        <p id="computer-choice" class="text-xl mt-2">-</p>
+      </div>
+    </div>
+
+    <!-- Result Message -->
+    <p id="result" class="text-lg font-bold mb-6 text-green-600">Let's play!</p>
+
+    <!-- Buttons -->
+    <div class="mb-4">
+      <button id="rock" class="bg-green-500 text-white py-2 px-4 rounded-lg mx-2 hover:bg-green-400">Rock</button>
+      <button id="paper" class="bg-blue-500 text-white py-2 px-4 rounded-lg mx-2 hover:bg-blue-400">Paper</button>
+      <button id="scissors" class="bg-red-500 text-white py-2 px-4 rounded-lg mx-2 hover:bg-red-400">Scissors</button>
+    </div>
+
+    <!-- Again button -->
+    <button id="again" class="bg-gray-600 text-white py-2 px-4 rounded-lg hover:bg-gray-500">Reset</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
